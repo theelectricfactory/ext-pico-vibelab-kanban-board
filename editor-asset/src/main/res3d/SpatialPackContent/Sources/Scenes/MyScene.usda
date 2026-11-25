@@ -1,0 +1,71 @@
+#usda 1.0
+(
+    customLayerData = {
+        string Copyright = "Copyright 2022 - 2024 PICO. All rights reserved."
+        string RuntimeVersion = "Runtime V6.1.0.0.rls.25"
+        string Version = "Spatial Editor V6.1.7"
+    }
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    reorder nameChildren = ["SpotLight", "SpotLight_1"]
+    def Xform "SpotLight" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        custom rel material:binding = None
+        token visibility = "inherited"
+        quatf xformOp:orient = (0.9330128, -0.24999985, 0.24999985, 0.06698726) (
+            customData = {
+                float3 euler = (-30, 30, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (4, 4, 6)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "SpotLightComponent"
+        {
+            float attenuationRadius = 10
+            bool castsShadowEnabled = 0
+            color4f color = (0.9987793, 0.9987793, 0.9987793, 1)
+            float falloffExponent = 1
+            uniform token info:id = "SpotLightComponent"
+            uint64 info:typeId = 2546492886525202599
+            float innerAngleInDegrees = 40
+            float intensity = 2500
+        }
+    }
+
+    def Xform "SpotLight_1" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        custom rel material:binding = None
+        quatf xformOp:orient = (0.9330128, -0.24999985, -0.24999985, -0.06698726) (
+            customData = {
+                float3 euler = (-29.999998, -30.000002, 4.93e-7)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-4, 4, 6)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "SpotLightComponent"
+        {
+            float attenuationRadius = 10
+            bool castsShadowEnabled = 0
+            color4f color = (0.9987793, 0.9987793, 0.9987793, 1)
+            float falloffExponent = 1
+            uniform token info:id = "SpotLightComponent"
+            uint64 info:typeId = 2546492886525202599
+            float innerAngleInDegrees = 40
+            float intensity = 3000
+        }
+    }
+}
+

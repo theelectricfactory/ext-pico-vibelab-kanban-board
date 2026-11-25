@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Kanban Board</string>
+
+    <!-- Board headings -->
+    <string name="board_ideas">Ideas</string>
+    <string name="board_todo">To Do</string>
+    <string name="board_in_progress">In Progress</string>
+    <string name="board_done">Done</string>
+
+    <!-- The Ideas composer -->
+    <string name="composer_write">Write</string>
+    <string name="composer_draw">Draw</string>
+    <string name="composer_write_hint">Write a message...</string>
+    <string name="composer_draw_hint">Draw here...</string>
+    <string name="composer_stick_it">Stick it!</string>
+
+    <!-- A board's options -->
+    <string name="options_align_notes">Align sticky notes</string>
+    <string name="options_reset_layout">Reset general layout</string>
+    <string name="options_open">Board options</string>
+    <string name="options_close">Close board options</string>
+
+    <!-- Accessibility only -->
+    <string name="clear">Clear</string>
+    <string name="trash">Trash</string>
+
+    <!-- The notes written on first run. Saved as ordinary notes, in the language of that first run. -->
+    <string name="first_run_drag">Drag me to In Progress</string>
+    <string name="first_run_tap">Tap me to read me up close</string>
+    <string name="first_run_draw">Draw your own in Ideas</string>
+
+    <!-- The getting-started guide: shown on first run, and again from the toolbar's Guide -->
+    <string name="intro_title">What is a kanban board?</string>
+    <string name="intro_body">A kanban board shows all your work at a glance. Every task is a sticky note, and the board it sits on tells you where that task stands.</string>
+    <string name="intro_todo">Tasks waiting to be started.</string>
+    <string name="intro_in_progress">What you are working on right now.</string>
+    <string name="intro_done">Finished. Well done!</string>
+    <string name="intro_how">Each note moves from left to right as the work moves forward, until it reaches Done.</string>
+    <string name="intro_close">Close</string>
+
+    <!-- The guide's second and third pages, and its navigation -->
+    <string name="guide_help_title">How it helps you</string>
+    <string name="guide_help_body">Instead of keeping a list in your head, you can see everything you have to do, and how far along it is.</string>
+    <string name="guide_help_glance">At a glance</string>
+    <string name="guide_help_glance_text">All your tasks in one place, sorted by where they stand.</string>
+    <string name="guide_help_focus">Focus</string>
+    <string name="guide_help_focus_text">Keep only a few notes in progress. Fewer things started means more things finished.</string>
+    <string name="guide_help_progress">Progress</string>
+    <string name="guide_help_progress_text">Every note that reaches Done is a win you can see.</string>
+    <string name="guide_use_title">How to use this board</string>
+    <string name="guide_use_write">Write</string>
+    <string name="guide_use_write_text">Write or draw on Ideas, pick a colour and press Stick it! The note lands on To Do.</string>
+    <string name="guide_use_move">Move</string>
+    <string name="guide_use_move_text">Pinch a note and drag it to the next board as the work moves on.</string>
+    <string name="guide_use_read">Read</string>
+    <string name="guide_use_read_text">Tap a note to bring it up close. Tap anywhere to send it back.</string>
+    <string name="guide_use_delete">Delete</string>
+    <string name="guide_use_delete_text">Drag a note onto the bin that appears under Ideas.</string>
+    <string name="guide_use_arrange">Arrange</string>
+    <string name="guide_use_arrange_text">Drag the bar under a board to move it, its corner to resize it. Find colours, and this guide, under “…”.</string>
+    <string name="guide_back">Back</string>
+    <string name="guide_next">Next</string>
+    <string name="guide_start">Get started</string>
+
+    <!-- The app's toolbar, under the boards -->
+    <string name="toolbar_guide">Guide</string>
+</resources>

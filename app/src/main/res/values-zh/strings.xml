@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">看板</string>
+
+    <string name="board_ideas">想法</string>
+    <string name="board_todo">待办</string>
+    <string name="board_in_progress">进行中</string>
+    <string name="board_done">已完成</string>
+
+    <string name="composer_write">文字</string>
+    <string name="composer_draw">手绘</string>
+    <string name="composer_write_hint">写点什么…</string>
+    <string name="composer_draw_hint">在这里画画…</string>
+    <string name="composer_stick_it">贴上去！</string>
+
+    <string name="options_align_notes">整理便利贴</string>
+    <string name="options_reset_layout">重置整体布局</string>
+    <string name="options_open">看板选项</string>
+    <string name="options_close">关闭看板选项</string>
+
+    <string name="clear">清除</string>
+    <string name="trash">垃圾桶</string>
+
+    <string name="first_run_drag">把我拖到“进行中”</string>
+    <string name="first_run_tap">点我，凑近看看</string>
+    <string name="first_run_draw">在“想法”里画一张你自己的吧</string>
+
+    <string name="intro_title">什么是看板？</string>
+    <string name="intro_body">看板让你一眼看清所有工作。每个任务都是一张便利贴，它贴在哪个看板上，就说明任务进行到了哪一步。</string>
+    <string name="intro_todo">等待开始的任务。</string>
+    <string name="intro_in_progress">你现在正在做的事情。</string>
+    <string name="intro_done">已经完成。干得好！</string>
+    <string name="intro_how">随着工作推进，每张便利贴从左往右移动，直到“已完成”。</string>
+    <string name="intro_close">关闭</string>
+
+    <string name="guide_help_title">它能帮你什么</string>
+    <string name="guide_help_body">不用再把清单记在脑子里：要做的每件事、做到了哪一步，全都看得见。</string>
+    <string name="guide_help_glance">一目了然</string>
+    <string name="guide_help_glance_text">所有任务都在一个地方，按进度排好。</string>
+    <string name="guide_help_focus">专注</string>
+    <string name="guide_help_focus_text">同时进行的便利贴少一点。开始的事情越少，完成的事情越多。</string>
+    <string name="guide_help_progress">进展</string>
+    <string name="guide_help_progress_text">每张到达“已完成”的便利贴，都是看得见的成果。</string>
+    <string name="guide_use_title">怎么使用这个看板</string>
+    <string name="guide_use_write">写下</string>
+    <string name="guide_use_write_text">在“想法”上写字或画画，选个颜色，再按“贴上去！”。便利贴会贴到“待办”。</string>
+    <string name="guide_use_move">移动</string>
+    <string name="guide_use_move_text">捏住便利贴，随着工作推进把它拖到下一个看板。</string>
+    <string name="guide_use_read">查看</string>
+    <string name="guide_use_read_text">点一下便利贴，把它拿近看。点任意地方放回去。</string>
+    <string name="guide_use_delete">删除</string>
+    <string name="guide_use_delete_text">把便利贴拖到“想法”下方出现的垃圾桶上。</string>
+    <string name="guide_use_arrange">整理</string>
+    <string name="guide_use_arrange_text">拖动看板下方的横条来移动它，拖动角落来调整大小。颜色和这份指南都在“…”里。</string>
+    <string name="guide_back">上一步</string>
+    <string name="guide_next">下一步</string>
+    <string name="guide_start">开始使用</string>
+
+    <string name="toolbar_guide">指南</string>
+</resources>
