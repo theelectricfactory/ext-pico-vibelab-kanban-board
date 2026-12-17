@@ -50,7 +50,7 @@
     <string name="guide_use_delete">删除</string>
     <string name="guide_use_delete_text">把便利贴拖到“想法”下方出现的垃圾桶上。</string>
     <string name="guide_use_arrange">整理</string>
-    <string name="guide_use_arrange_text">拖动看板下方的横条来移动它，拖动角落来调整大小。颜色和这份指南都在“…”里。</string>
+    <string name="guide_use_arrange_text">拖动看板下方的横条来移动它，拖动角落来调整大小。颜色在“…”里，这份指南在工具栏上。</string>
     <string name="guide_back">上一步</string>
     <string name="guide_next">下一步</string>
     <string name="guide_start">开始使用</string>

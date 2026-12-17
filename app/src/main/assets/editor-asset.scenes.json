@@ -1,0 +1,164 @@
+{
+  "activeScenePath": "Sources/Scenes/MyScene.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/MyScene.usda",
+      "container": {
+        "appContainer": "WindowContainer",
+        "bounded": true,
+        "contentHost": "SpatialView",
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Volume",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": [
+          320,
+          320,
+          320
+        ],
+        "sizeMeters": [
+          0.25599998235702515,
+          0.25599998235702515,
+          0.25599998235702515
+        ],
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "SharedSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use WindowContainer with SpatialView and keep loaded content inside the authored volume."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SpotLight",
+          "name": "SpotLight",
+          "parentPath": "Root",
+          "path": "Root/SpotLight",
+          "protocolEntityId": "entity_248569686067773462",
+          "resources": {},
+          "transform": {
+            "position": [
+              4,
+              4,
+              6
+            ],
+            "rotation": [
+              -0.24999985098838806,
+              0.24999985098838806,
+              0.06698726117610931,
+              0.9330127835273743
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SpotLight_1",
+          "name": "SpotLight_1",
+          "parentPath": "Root",
+          "path": "Root/SpotLight_1",
+          "protocolEntityId": "entity_248569686067773463",
+          "resources": {},
+          "transform": {
+            "position": [
+              -4,
+              4,
+              6
+            ],
+            "rotation": [
+              -0.24999985098838806,
+              -0.24999985098838806,
+              -0.06698726117610931,
+              0.9330127835273743
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 2,
+      "guid": "11464a7d-a414-44ca-a0d8-c8dbfe20cdaa",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [],
+          "entityId": "scene:myscene:Root/SpotLight",
+          "name": "SpotLight",
+          "path": "Root/SpotLight",
+          "protocolEntityId": "entity_248569686067773462",
+          "transform": {
+            "position": [
+              4,
+              4,
+              6
+            ],
+            "rotation": [
+              -0.24999985098838806,
+              0.24999985098838806,
+              0.06698726117610931,
+              0.9330127835273743
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [],
+          "entityId": "scene:myscene:Root/SpotLight_1",
+          "name": "SpotLight_1",
+          "path": "Root/SpotLight_1",
+          "protocolEntityId": "entity_248569686067773463",
+          "transform": {
+            "position": [
+              -4,
+              4,
+              6
+            ],
+            "rotation": [
+              -0.24999985098838806,
+              -0.24999985098838806,
+              -0.06698726117610931,
+              0.9330127835273743
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:myscene",
+      "name": "MyScene",
+      "rootCount": 2,
+      "sourcePath": "Sources/Scenes/MyScene.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/MyScene"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}

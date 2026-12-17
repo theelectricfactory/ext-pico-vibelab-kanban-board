@@ -57,7 +57,7 @@
     <string name="guide_use_delete">Delete</string>
     <string name="guide_use_delete_text">Drag a note onto the bin that appears under Ideas.</string>
     <string name="guide_use_arrange">Arrange</string>
-    <string name="guide_use_arrange_text">Drag the bar under a board to move it, its corner to resize it. Find colours, and this guide, under “…”.</string>
+    <string name="guide_use_arrange_text">Drag the bar under a board to move it, its corner to resize it. Find colours under “…”, and this guide on the toolbar.</string>
     <string name="guide_back">Back</string>
     <string name="guide_next">Next</string>
     <string name="guide_start">Get started</string>

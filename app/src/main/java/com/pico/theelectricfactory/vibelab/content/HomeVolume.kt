@@ -40,7 +40,7 @@ import com.pico.spatial.core.ecs.System as EcsSystem
  * The composer — the text field and "Stick it!" — lives on the Ideas board itself, under its
  * heading, so a new note appears on the open part of the same face it was written on.
  *
- * The scene comes from the `:editor-asset` module — see [loadEditorScene].
+ * The scene comes from the packed Spatial Editor bundle — see [loadEditorScene].
  *
  * State lives here and the panels stay stateless — add more `AttachmentPanel`s (or 3D entities via
  * `content.addEntity`) alongside the existing ones as the app grows.

@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         // Identifies the app on the device and in the store; it cannot change once published.
-        applicationId = "com.pico.theelectricfactory.vibelab.kanban"
+        applicationId = "com.theelectricfactory.vibelab.kanban"
         minSdk = 35
         targetSdk = 35
         versionCode = 1
@@ -51,7 +51,6 @@ dependencies {
     implementation(libs.platform)
     implementation(libs.foundation)
     implementation(libs.design)
-    implementation(project(":editor-asset"))
 }
 
 // Load-bearing: SpatialUI ships its own fork of compose.ui / compose.foundation under
